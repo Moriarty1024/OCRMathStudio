@@ -1,0 +1,26 @@
+{
+  "mode": "online",
+  "language_hint": "auto",
+  "online": {
+    "provider": "deepseek",
+    "preset_key": "deepseek",
+    "endpoint": "https://api.deepseek.com/chat/completions",
+    "api_key": "sk-替换为你的DeepSeek密钥",
+    "model": "deepseek-flash",
+    "timeout": 60
+  },
+  "offline": {
+    "tesseract_lang": "chi_sim+eng",
+    "ocr_engine": "tesseract",
+    "formula_engine": "pix2tex",
+    "table_enabled": true
+  },
+  "ui": {
+    "theme": "dark",
+    "font_size": 13,
+    "roundness": "standard",
+    "show_engine_label": true,
+    "auto_copy_result": false,
+    "last_image_dir": ""
+  }
+}

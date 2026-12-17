@@ -1,0 +1,29 @@
+# OCRMathStudio 依赖
+# Python 3.9+（推荐 3.10+）
+# 安装：pip install -r requirements.txt
+
+# --- 必装：跨平台 GUI ---
+PySide6>=6.6,<7.0
+
+# --- 必装：图像处理 / HTTP ---
+Pillow>=10.0
+requests>=2.31
+
+# --- 联网模式：多模态 OCR 通过 OpenAI 兼容 API 完成，无需额外库 ---
+# （使用 requests 直接调用即可）
+
+# --- 离线模式：本地 OCR（Tesseract 的 Python 封装）---
+# 注意：Tesseract 引擎与中文/英文语言包已随打包版内置，源码用户需自行安装系统 Tesseract
+pytesseract>=0.3.10
+
+# --- 表格导出：Excel (.xlsx) ---
+openpyxl>=3.1
+
+# --- 离线模式：公式识别（可选但推荐）。
+# pix2tex 依赖 torch，体积较大；未安装时软件会提示，离线公式识别不可用，
+# 但离线文本识别仍可用。若安装困难可跳过，仅使用联网公式识别。
+# pix2tex>=0.1.4
+# torch>=2.0
+
+# --- 开发/测试（可选）---
+# pytest>=8.0
