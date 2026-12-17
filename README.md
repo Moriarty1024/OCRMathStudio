@@ -185,6 +185,6 @@ pytest -q
 
 ## 📄 许可
 
-本项目使用 [MIT License](LICENSE)。
+本项目使用 GPL-2.0 license
 
 第三方依赖：PySide6（LGPLv3）、Pillow（HPND）、requests（Apache-2.0）、pytesseract（Apache-2.0）、openpyxl（MIT）、可选 pix2tex（MIT）。使用时请遵守各依赖与所用 OCR API 服务的许可条款。
